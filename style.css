@@ -1,0 +1,263 @@
+* {
+    overflow-x: hidden;
+    overflow-y: hidden;
+    margin: 0px;
+    padding: 0px;
+}
+.cloud {
+    position: absolute;
+    width: 100%;
+    height: 45vh;
+}
+.ile {
+    width: 100%;
+    position: absolute;
+}
+.plane {
+    position: relative;
+    top: -80px;
+    animation: plane 2.5s linear 0s infinite;
+}
+@keyframes plane {
+    from {
+        transform: translate(1500px);
+    }
+    to {
+        transform: translate(-400px);
+    }
+}
+.chopper {
+    position: relative;
+    top: 50px;
+    width: 200px;
+    animation: chopper 4.5s linear 0s infinite;
+}
+@keyframes chopper {
+    from {
+        transform: translate(1450px);
+    }
+    to {
+        transform: translate(-550px);
+    }
+}
+.grass {
+    width: 100%;
+    position: relative;
+    top: 95px;
+    height: 2.5vh;
+    background-color: rgb(120,247,90);
+}
+.titi {
+    width: 100%;
+    position: relative;
+    top: 90px;
+    height: 24.9vh;
+}
+.blacko {
+    width: 100%;
+    position: relative;
+    top: 86px;
+    height: 9.3vh;
+    background-color: rgb(49,48,48);   
+}
+.broz {
+    width: 100%;
+    position: relative;
+    height: 24.9vh;
+    top: 82px;
+}
+.scooter {
+    position: relative;
+    top: -477px;
+    animation: scooter 4s linear 0s infinite;
+}
+@keyframes scooter {
+    from {
+        transform: translate(1450px);
+    }
+    to {
+        transform: translate(-550px);
+    }
+}
+.white-lorry {
+    position: relative;
+    width: 200px;
+    top: -360px;
+    z-index: 10;
+    animation: white-lorry 3s linear 0s infinite;
+}
+@keyframes white-lorry {
+    from {
+        transform: translate(1450px);
+    }
+    to {
+        transform: translate(-550px);
+    }
+}
+.yellow-taxi {
+    position: relative;
+    width: 200px;
+    top: -444px;
+    animation: yellow-taxi 4.5s linear 0s infinite;
+}
+@keyframes yellow-taxi {
+    from {
+        transform: translate(1450px);
+    }
+    to {
+        transform: translate(-550px);
+    }
+}
+.female-passerby {
+    position: relative;
+    width: 150px;
+    top: -587px;
+    animation: female-passerby 15s linear 0s infinite;
+}
+@keyframes female-passerby {
+    from {
+        transform: translate(-600px);
+    }
+    to {
+        transform: translate(1200px);
+    }
+}
+.male-passerby {
+    position: relative;
+    width: 150px;
+    top: -597px;
+    animation: male-passerby 18s linear 0s infinite;
+}
+
+@keyframes male-passerby {
+    from {
+        transform: translate(1400px);
+    }
+    to {
+        transform: translate(-800px);
+    }
+}
+
+.street-sign {
+    position: relative;
+    top: -322px;
+    left: 350px;
+}
+
+.sign-street {
+    position: relative;
+    top: -322px;
+    right: 850px;
+}
+
+.street-lamp {
+    position: relative;
+    width: 100px;
+    top: -357px;
+    left: 120px;
+}
+
+.lamp-street {
+    position: relative;
+    width: 100px;
+    top: -357px;
+    left: -290px;
+}
+
+.samp-ltreet {
+    position: relative;
+    width: 100px;
+    top: -576.5px;
+    left: 830px;
+}
+
+.pmal-teerts {
+    position: relative;
+    width: 100px;
+    top: -576.5px;
+    left: 400px;
+}
+
+.pams-teetrl {
+    position: relative;
+    width: 100px;
+    top: -576.5px;
+    right: 60px;
+}
+
+.okada {
+    position: relative;
+    width: 120px;
+    top: -371px;
+    animation: okada 8.5s linear 0s infinite;
+}
+
+@keyframes okada {
+    from {
+        transform: translate(-700px);
+    }
+    to {
+        transform: translate(1500px);
+    }
+}
+
+.convertible {
+    position: relative;
+    width: 200px;
+    top: -475px;
+    animation: convertible 2s linear 0s infinite;
+}
+
+@keyframes convertible {
+    from {
+        transform: translate(-700px);
+    }
+    to {
+        transform: translate(1500px);
+    }
+}
+
+.eyt {
+    position: relative;
+    width: 200px;
+    top: -350px;
+    animation: eyt 3s linear 0s infinite;
+}
+
+@keyframes eyt {
+    from {
+        transform: translate(-700px);
+    }
+    to {
+        transform: translate(1500px);
+    }
+}
+
+.yellow-lorry {
+    position: relative;
+    width: 200px;
+    top: -325px;
+    animation: yellow-lorry 6.5s linear 0s infinite;
+}
+
+@keyframes yellow-lorry {
+    from {
+        transform: translate(-950px);
+    }
+    to {
+        transform: translate(1400px);
+    }
+}
+
+.br {
+    position: relative;
+    width: 200px;
+    top: -1017px;
+}
+
+.fr {
+    position: relative;
+    width: 200px;
+    top: -917px;
+    right: 800px;
+}
